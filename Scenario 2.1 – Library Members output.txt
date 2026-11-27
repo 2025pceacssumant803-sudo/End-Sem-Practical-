@@ -1,0 +1,69 @@
+1.
+Output
+
+text
+switched to db library
+
+{
+    acknowledged: true,
+    insertedIds: {
+        '0': ObjectId('...'),
+        '1': ObjectId('...'),
+        '2': ObjectId('...'),
+        '3': ObjectId('...')
+    }
+}
+
+admin    40.00 KiB
+config   72.00 KiB
+library  40.00 KiB
+local    72.00 KiB
+
+members
+
+
+
+2.
+{ name: 'Ravi', address: { city: 'Chennai', pin: '600001' } }
+
+{ name: 'Kumar', address: { city: 'Chennai', pin: '600028' } }
+
+
+
+
+3.
+{
+    name: 'Ravi',
+    borrowed: ['Python Basics', 'MongoDB Guide']
+}
+
+{
+    name: 'Sita',
+    borrowed: ['MongoDB Guide']
+}
+
+
+4.
+{ name: 'Ravi' }
+
+
+5.
+{ name: 'Kumar' }
+
+
+
+6,
+{
+    acknowledged: true,
+    insertedId: null,
+    matchedCount: 1,
+    modifiedCount: 1,
+    upsertedCount: 0
+}
+
+
+
+7.
+2
+
+true
